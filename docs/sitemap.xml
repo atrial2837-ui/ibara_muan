@@ -2,37 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/?tab=ranking</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/?tab=songs</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/?tab=timeline</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/?tab=playlists</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E7%A5%9D%E7%A6%8F-yoasobi</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -193,6 +193,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/mela-%E7%B7%91%E9%BB%84%E8%89%B2%E7%A4%BE%E4%BC%9A</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/ch4nge-giga</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -219,12 +225,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/god-knows-%E6%B6%BC%E5%AE%AE%E3%83%8F%E3%83%AB%E3%83%92-%E5%B9%B3%E9%87%8E%E7%B6%BE</loc>
     <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/mela-%E7%B7%91%E9%BB%84%E8%89%B2%E7%A4%BE%E4%BC%9A</loc>
-    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -265,6 +265,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%81%A8%E3%83%93%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%83%E3%83%97-unison-square-garden</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E6%9C%88%E3%81%AE%E3%83%AF%E3%83%AB%E3%83%84-%E8%AB%8C%E5%B1%B1%E5%AE%9F%E7%94%9F</loc>
     <lastmod>2026-07-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -273,12 +279,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/i-beg-you-aimer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%81%A8%E3%83%93%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%83%E3%83%97-unison-square-garden</loc>
-    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -523,8 +523,20 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84-vaundy</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B-yoasobi</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%BE%A4%E9%9D%92-yoasobi</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -549,18 +561,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%90%9B%E3%81%AE%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E7%89%A9%E8%AA%9E-supercell</loc>
     <lastmod>2026-09-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84-vaundy</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%BE%A4%E9%9D%92-yoasobi</loc>
-    <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -829,6 +829,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/alive-claris</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E6%9B%87%E5%A4%A9-does</loc>
     <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -919,12 +925,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/alive-claris</loc>
-    <lastmod>2026-07-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%A0%E3%81%84%E3%81%97%E3%81%8D%E3%82%85%E3%83%BC%E3%81%A0%E3%81%84%E3%81%97%E3%82%85%E3%81%8D-femme-fatale</loc>
     <lastmod>2025-08-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -939,6 +939,12 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/eye-kanaria</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E5%9C%B0%E7%90%83%E6%9C%80%E5%BE%8C%E3%81%AE%E5%91%8A%E7%99%BD%E3%82%92-kemu</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1011,12 +1017,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E9%85%94%E3%81%84%E3%81%A9%E3%82%8C%E7%9F%A5%E3%82%89%E3%81%9A-kanaria</loc>
     <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E5%9C%B0%E7%90%83%E6%9C%80%E5%BE%8C%E3%81%AE%E5%91%8A%E7%99%BD%E3%82%92-kemu</loc>
-    <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1147,6 +1147,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%AD%E3%82%AD-%E3%81%BF%E3%81%8D%E3%81%A8p</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%A2%E3%83%9D%E3%83%AD-%E3%83%9D%E3%83%AB%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -1197,12 +1203,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/cry-baby-official%E9%AB%AD%E7%94%B7dism</loc>
     <lastmod>2026-07-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%AD%E3%82%AD-%E3%81%BF%E3%81%8D%E3%81%A8p</loc>
-    <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1501,6 +1501,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E9%9D%92%E3%81%84%E3%83%99%E3%83%B3%E3%83%81-%E3%82%B5%E3%82%B9%E3%82%B1</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%AC%E3%82%A4%E3%83%B3-%E3%82%B7%E3%83%89</loc>
     <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1663,12 +1669,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E9%9D%92%E3%81%84%E3%83%99%E3%83%B3%E3%83%81-%E3%82%B5%E3%82%B9%E3%82%B1</loc>
-    <lastmod>2026-05-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3-%E3%83%8A%E3%83%A6%E3%82%BF%E3%83%B3%E6%98%9F%E4%BA%BA</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -1795,6 +1795,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%9D%E3%81%B0%E3%81%8B%E3%81%99-judy-and-mary</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E7%B4%85%E8%93%AE%E3%81%AE%E5%BC%93%E7%9F%A2-linked-horizon</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -1867,6 +1873,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%A0%B4%E6%BB%85%E3%81%AE%E7%B4%94%E6%83%85-%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/bad-apple-%E4%B8%8A%E6%B5%B7%E3%82%A2%E3%83%AA%E3%82%B9%E5%B9%BB%E6%A8%82%E5%9B%A3</loc>
     <lastmod>2026-08-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -1897,6 +1909,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%B7%B1%E6%84%9B-%E6%B0%B4%E6%A8%B9%E5%A5%88%E3%80%85</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E6%84%9F%E9%9B%BB-%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB</loc>
     <lastmod>2026-10-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1917,6 +1935,12 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/end-tree-164</loc>
     <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%A7%81%E3%81%AF%E6%9C%80%E5%BC%B7-ado</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1959,12 +1983,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93-honeyworks</loc>
     <lastmod>2026-09-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%9D%E3%81%B0%E3%81%8B%E3%81%99-judy-and-mary</loc>
-    <lastmod>2026-08-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2047,6 +2065,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%9E%E3%83%88%E3%83%AA%E3%83%A7%E3%82%B7%E3%82%AB-%E3%83%8F%E3%83%81</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%98%98%E6%9C%88-%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2055,12 +2079,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/giraffe-blues-%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC</loc>
     <lastmod>2026-08-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%A0%B4%E6%BB%85%E3%81%AE%E7%B4%94%E6%83%85-%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC</loc>
-    <lastmod>2026-06-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2089,14 +2107,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/ghost-%E6%98%9F%E8%A1%97%E3%81%99%E3%81%84%E3%81%9B%E3%81%84</loc>
-    <lastmod>2026-07-31</lastmod>
+    <loc>https://ibara-muan-songlist.pages.dev/song/u-i-%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%B7%B1%E6%84%9B-%E6%B0%B4%E6%A8%B9%E5%A5%88%E3%80%85</loc>
-    <lastmod>2026-07-05</lastmod>
+    <loc>https://ibara-muan-songlist.pages.dev/song/ghost-%E6%98%9F%E8%A1%97%E3%81%99%E3%81%84%E3%81%9B%E3%81%84</loc>
+    <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2133,12 +2151,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E4%BE%8B%E3%81%88%E3%81%B0%E3%80%81%E4%BB%8A%E6%AD%A4%E5%87%A6%E3%81%AB%E7%BD%AE%E3%81%8B%E3%82%8C%E3%81%9F%E8%8A%B1%E3%81%AB-164</loc>
     <lastmod>2025-08-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E7%A7%81%E3%81%AF%E6%9C%80%E5%BC%B7-ado</loc>
-    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2239,12 +2251,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%9E%E3%83%88%E3%83%AA%E3%83%A7%E3%82%B7%E3%82%AB-%E3%83%8F%E3%83%81</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%A1%E3%83%BC%E3%83%99%E3%83%AB-%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3</loc>
     <lastmod>2026-07-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2277,12 +2283,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%8B%E3%81%84%E3%81%97%E3%82%93%E3%81%AE%E3%81%84%E3%81%A1%E3%81%92%E3%81%8D-%E5%A4%A9%E6%9C%88-%E3%81%82%E3%81%BE%E3%81%A4%E3%81%8D</loc>
     <lastmod>2026-10-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/u-i-%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0</loc>
-    <lastmod>2026-06-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3391,6 +3391,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/absolute-5-%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E4%B8%80%E7%95%AA%E7%B6%BA%E9%BA%97%E3%81%AA%E7%A7%81%E3%82%92-%E4%B8%AD%E5%B3%B6%E7%BE%8E%E5%98%89</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -3465,6 +3471,12 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/ray-bump-of-chicken</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%92%E3%83%88%E3%83%AA%E3%82%B4%E3%83%88-claris</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3577,12 +3589,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/absolute-5-%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC</loc>
-    <lastmod>2026-07-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%AE%E3%83%88%E3%83%88%E3%83%AD-%E4%BA%95%E4%B8%8A%E3%81%82%E3%81%9A%E3%81%BF</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -3631,6 +3637,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/innocence-%E8%97%8D%E4%BA%95%E3%82%A8%E3%82%A4%E3%83%AB</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%AA%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0-%E9%BB%92%E3%81%86%E3%81%95p</loc>
     <lastmod>2025-07-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -3639,6 +3651,12 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E9%9D%92-164</loc>
     <lastmod>2025-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%96%B0%E6%99%82%E4%BB%A3-ado</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3663,12 +3681,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E4%B8%96%E7%95%8C%E3%81%AF%E6%81%8B%E3%81%AB%E8%90%BD%E3%81%A1%E3%81%A6%E3%81%84%E3%82%8B-chico-with-honeyworks</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%83%92%E3%83%88%E3%83%AA%E3%82%B4%E3%83%88-claris</loc>
-    <lastmod>2026-10-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3841,20 +3853,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/innocence-%E8%97%8D%E4%BA%95%E3%82%A8%E3%82%A4%E3%83%AB</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%AD%E3%83%AA%E3%83%88%E3%83%AA%E3%82%BB%E3%83%B3-40mp</loc>
     <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E6%96%B0%E6%99%82%E4%BB%A3-ado</loc>
-    <lastmod>2025-05-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4075,6 +4075,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/crossing-field-lisa</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%A5%BD%E3%81%8D%E3%81%99%E3%81%8E%E3%81%A6%E6%BB%85-m-lk</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4255,12 +4261,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/crossing-field-lisa</loc>
-    <lastmod>2026-07-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E5%86%8D%E4%BC%9A-lisa%C3%97uru</loc>
     <lastmod>2026-04-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -4275,6 +4275,12 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/me-me-she-radwimps</loc>
     <lastmod>2026-10-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%82%E3%82%93%E3%81%AA%E3%81%AB%E4%B8%80%E7%B7%92%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AB-see-saw</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4479,12 +4485,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E8%84%B1%E7%8D%84-neru</loc>
     <lastmod>2026-07-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%81%82%E3%82%93%E3%81%AA%E3%81%AB%E4%B8%80%E7%B7%92%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AB-see-saw</loc>
-    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5197,6 +5197,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9-aiko</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E4%BA%A1%E5%9C%8B%E8%A6%9A%E9%86%92%E3%82%AB%E3%82%BF%E3%83%AB%E3%82%B7%E3%82%B9-ali-project</loc>
     <lastmod>2026-06-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -5457,12 +5463,6 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB-%E5%84%AA%E9%87%8C</loc>
     <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ibara-muan-songlist.pages.dev/song/%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9-aiko</loc>
-    <lastmod>2025-08-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7161,6 +7161,18 @@
   <url>
     <loc>https://ibara-muan-songlist.pages.dev/song/w-x-y%E2%94%83tani-yuuki</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/?v=nzce95dCodM</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibara-muan-songlist.pages.dev/?v=da8ufE9Qzo4</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
